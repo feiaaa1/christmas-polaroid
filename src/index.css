@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@import url("https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@400;700&family=Playfair+Display:wght@400;700&family=Dancing+Script:wght@400;700&display=swap");
+
+:root {
+	--christmas-red: #c41e3a;
+	--christmas-green: #165b33;
+	--christmas-gold: #ffd700;
+	--christmas-white: #f8f9fa;
+	--christmas-dark: #1a1a2e;
+}
+
+body {
+	margin: 0;
+	font-family: "Playfair Display", serif;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+}
+
+.christmas-title {
+	font-family: "Mountains of Christmas", cursive;
+	text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5), 0 0 20px rgba(255, 215, 0, 0.3);
+}
+
+.handwriting {
+	font-family: "Dancing Script", cursive;
+}
+
+/* 圣诞节主题装饰 */
+.christmas-border {
+	border: 3px solid var(--christmas-gold);
+	box-shadow: 0 0 15px rgba(255, 215, 0, 0.3),
+		inset 0 0 15px rgba(255, 215, 0, 0.1);
+}
+
+/* 雪花动画增强 */
+@keyframes snowfall {
+	0% {
+		transform: translateY(-10px) rotate(0deg);
+		opacity: 0;
+	}
+	10% {
+		opacity: 1;
+	}
+	90% {
+		opacity: 1;
+	}
+	100% {
+		transform: translateY(100vh) rotate(360deg);
+		opacity: 0;
+	}
+}
+
+/* 圣诞灯泡效果 */
+@keyframes twinkle {
+	0%,
+	100% {
+		opacity: 1;
+		filter: brightness(1.2);
+	}
+	50% {
+		opacity: 0.6;
+		filter: brightness(0.8);
+	}
+}
+
+.twinkle {
+	animation: twinkle 2s ease-in-out infinite;
+}
+
+/* 拍立得照片样式 */
+.polaroid-frame {
+	background: linear-gradient(145deg, #ffffff 0%, #f0f0f0 100%);
+	box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4), 0 5px 15px rgba(0, 0, 0, 0.2),
+		inset 0 1px 0 rgba(255, 255, 255, 0.8);
+	border: 1px solid #e0e0e0;
+}
+
+/* 相机样式 */
+.camera-body {
+	background: linear-gradient(180deg, #dc2626 0%, #991b1b 100%);
+	box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5),
+		inset 0 2px 4px rgba(255, 255, 255, 0.2);
+}
+
+.camera-button {
+	background: linear-gradient(180deg, #fbbf24 0%, #d97706 100%);
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3),
+		inset 0 2px 4px rgba(255, 255, 255, 0.3);
+}
+
+.camera-button:hover {
+	background: linear-gradient(180deg, #fcd34d 0%, #f59e0b 100%);
+}
+
+.camera-button:active {
+	transform: scale(0.95);
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3), inset 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* 滚动条样式 */
+::-webkit-scrollbar {
+	width: 10px;
+}
+
+::-webkit-scrollbar-track {
+	background: var(--christmas-dark);
+}
+
+::-webkit-scrollbar-thumb {
+	background: var(--christmas-red);
+	border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+	background: var(--christmas-gold);
+}
